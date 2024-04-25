@@ -1,4 +1,5 @@
-**Clonagem de Repositórios:** Clonar um repositório no GitHub é como baixar uma cópia completa de um projeto para o seu próprio computador. Isso permite que você trabalhe no projeto localmente, sem precisar estar conectado à internet.
+# **Clonagem de Repositórios:** 
+Clonar um repositório no GitHub é como baixar uma cópia completa de um projeto para o seu próprio computador. Isso permite que você trabalhe no projeto localmente, sem precisar estar conectado à internet.
 
 **Commit: Um "commit" no Git é uma maneira de salvar suas mudanças no projeto, como tirar uma foto do seu progresso. Essas fotos (snapshot) são acompanhadas por mensagens que explicam as alterações feitas. É uma forma organizada e rastreável de registrar suas contribuições ao projeto.**
 
