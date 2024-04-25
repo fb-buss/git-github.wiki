@@ -2,9 +2,9 @@
 Clonar um repositório no GitHub é como baixar uma cópia completa de um projeto para o seu próprio computador. Isso permite que você trabalhe no projeto localmente, sem precisar estar conectado à internet.
 
 # **Commit:** 
-Um **"commit"** no Git é uma maneira de salvar suas mudanças no projeto, como tirar uma foto do seu progresso. Essas fotos (snapshot) são acompanhadas por mensagens que explicam as alterações feitas. É uma forma organizada e rastreável de registrar suas contribuições ao projeto.**
+Um **"commit"** no Git é uma maneira de salvar suas mudanças no projeto, como tirar uma foto do seu progresso. Essas fotos (snapshot) são acompanhadas por mensagens que explicam as alterações feitas. É uma forma organizada e rastreável de registrar suas contribuições ao projeto.
 
-🤍 Um "snapshot" é uma captura do estado atual dos arquivos em um determinado momento, como uma fotografia instantânea do seu projeto.
+🤍 Um **"snapshot"** é uma captura do estado atual dos arquivos em um determinado momento, como uma fotografia instantânea do seu projeto.
 
 # **Push:**
 No Git, um "push" é o ato de enviar suas alterações locais para o repositório remoto, como o GitHub. Isso atualiza o repositório remoto com suas contribuições, permitindo que outros vejam e trabalhem com suas alterações. No GitHub, após fazer um commit, você usa o push para enviar essas alterações para o repositório remoto, mantendo-o sincronizado com seu repositório local e tornando suas contribuições disponíveis para outros colaboradores.
